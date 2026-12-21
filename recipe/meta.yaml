@@ -3,7 +3,7 @@
 
 package:
   name: r-graddescent
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e9acd505aea624c381cfe95839460a2dad4df4f4937007d65c65e2c4a5ddafcb
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
